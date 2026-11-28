@@ -6,7 +6,8 @@ Aplicación de escritorio en JavaFX para registrar y administrar contactos. Los 
 
 - Registrar contactos con nombre, apellido, correo, teléfono, dirección y ciudad.
 - Validar el formulario: campos obligatorios, formato de correo y teléfono en formato internacional (E.164, por ejemplo `+56987654321`). El teléfono es opcional.
-- Listar los contactos ordenados por apellido y nombre.
+- Listar los contactos registrados.
+- Evitar correos duplicados: si el correo ya está registrado, se muestra un mensaje de error.
 - Editar un contacto: selecciónalo en la tabla y presiona **Editar** para cargar sus datos en el formulario. **Guardar** aplica los cambios y **Limpiar** vuelve al modo de nuevo contacto.
 - Eliminar un contacto, con confirmación previa.
 
@@ -32,7 +33,7 @@ ContactsFX/
 │       ├── java/
 │       │   ├── cl/duoc/contactsfx/
 │       │   │   ├── controller/
-│       │   │   │   └── HomeController.java
+│       │   │   │   └── MainController.java
 │       │   │   ├── database/
 │       │   │   │   └── DbConnection.java
 │       │   │   ├── model/
@@ -49,7 +50,7 @@ ContactsFX/
 │               ├── css/
 │               │   └── application.css
 │               └── view/
-│                   └── home-view.fxml
+│                   └── main-view.fxml
 ├── LICENSE
 ├── mvnw
 ├── mvnw.cmd

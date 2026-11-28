@@ -1,0 +1,16 @@
+/* Quita el borde exterior y el resaltado azul al hacer clic */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+/* Mantiene los insets en 0 también cuando el ScrollPane tiene el foco */
+.scroll-pane:focused {
+    -fx-background-insets: 0;
+}
+
+/* Hace transparente el fondo interno del ScrollPane */
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
